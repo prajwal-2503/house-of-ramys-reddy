@@ -1,0 +1,70 @@
+{
+  "products": [
+    {
+      "id": "leh-1",
+      "name": "Royal Zardozi Crimson Lehenga",
+      "category": "lehengas",
+      "price": 48999,
+      "originalPrice": 58999,
+      "image": "https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&q=80&w=1000",
+      "description": "Handcrafted pure silk crimson lehenga featuring intricate gold zardozi embroidery, royal peacock motifs, and a heavily embellished dupatta.",
+      "badge": "Bestseller",
+      "sizes": ["S", "M", "L", "XL", "Customized"]
+    },
+    {
+      "id": "leh-2",
+      "name": "Emerald Royale Velvet Lehenga",
+      "category": "lehengas",
+      "price": 54999,
+      "originalPrice": 65000,
+      "image": "https://images.unsplash.com/photo-1583391733956-3750e0ff4e8b?auto=format&fit=crop&q=80&w=1000",
+      "description": "Exquisite emerald green plush velvet lehenga paired with contrasting antique gold stone work and hand-woven silk blouse.",
+      "badge": "New Arrival",
+      "sizes": ["S", "M", "L", "Customized"]
+    },
+    {
+      "id": "half-1",
+      "name": "Traditional Pattu Gold & Magenta Half Saree",
+      "category": "half-sarees",
+      "price": 32999,
+      "originalPrice": 39999,
+      "image": "https://images.unsplash.com/photo-1617627143750-d86bc21e42bb?auto=format&fit=crop&q=80&w=1000",
+      "description": "Authentic Kanchipuram silk half saree set in rich magenta and temple zari border skirt with matching Voni and designer blouse.",
+      "badge": "Exclusive",
+      "sizes": ["S", "M", "L", "XL"]
+    },
+    {
+      "id": "half-2",
+      "name": "Royal Sapphire Traditional Langa Voni",
+      "category": "half-sarees",
+      "price": 29999,
+      "originalPrice": 35999,
+      "image": "https://images.unsplash.com/photo-1610030471063-718e00192e42?auto=format&fit=crop&q=80&w=1000",
+      "description": "Stunning royal blue and gold brocade half saree adorned with intricate threadwork and traditional heritage borders.",
+      "badge": "Trending",
+      "sizes": ["S", "M", "L", "Customized"]
+    },
+    {
+      "id": "sar-1",
+      "name": "Heritage Kanjivaram Pure Silk Saree",
+      "category": "sarees",
+      "price": 38999,
+      "originalPrice": 45999,
+      "image": "https://images.unsplash.com/photo-1617627143054-d86bc21e42bb?auto=format&fit=crop&q=80&w=1000",
+      "description": "Pure mulberry silk Kanjivaram saree in deep maroon with rich gold zari pallu and traditional rich paisley motifs.",
+      "badge": "Masterpiece",
+      "sizes": ["Free Size (6.5m with Blouse)"]
+    },
+    {
+      "id": "sar-2",
+      "name": "Zardozi Organza Designer Saree",
+      "category": "sarees",
+      "price": 27999,
+      "originalPrice": 33999,
+      "image": "https://images.unsplash.com/photo-1572804013309-59a88b7e92f1?auto=format&fit=crop&q=80&w=1000",
+      "description": "Lightweight translucent organza saree embellished with scattered pearl embroidery and scalloped border work.",
+      "badge": "Popular",
+      "sizes": ["Free Size (6.5m with Blouse)"]
+    }
+  ]
+}
